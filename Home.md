@@ -13,4 +13,4 @@ Implementation Timeline:
 Gameplay: Day 1, 2, 3
 Graphics: Day 3, 4, 5
 Soundtrack/SoundFx Day 4, 5
-4. Leaderboard Day 5
+Leaderboard Day 5
